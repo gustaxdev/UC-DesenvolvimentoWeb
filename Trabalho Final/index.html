@@ -7,6 +7,7 @@
     <meta name="description" content="Portfólio pessoal - Gustavo Correia Machado">
     <title>Gustavo | Portfólio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="trabalho.js" defer></script>
 </head>
 
 <body>
@@ -68,6 +69,7 @@
         </section>
         <section id="contato">
             <h2>Entre em contato</h2>
+
             <form id="form-contato">
                 <div>
                     <label for="nome">Nome</label>
@@ -96,10 +98,13 @@
                 </div>
 
                 <div class="larguraCampo botaoFormulario">
-                    <button class="botao" type="submit">Enviar mensagem</button>
-                    <button class="botao botaoSecundario" type="reset">Limpar</button>
+                    <button type="button" class="botao" onclick="enviarFormulario()">Enviar mensagem</button>
+
+                    <button type="button" class="botaoSecundario" onclick="limparFormulario()">Limpar</button>
                 </div>
             </form>
+
+            <p id="mensagem-formulario"></p>
         </section>
     </main>
 
@@ -109,11 +114,11 @@
         <p>Engenharia de Software</p>
         <div class="contato-footer">
             <a href="https://github.com/gustaxdev" target="_blank">GitHub</a>
-            <a href="https://www.linkedin.com/in/gustavo-machado-3a61723b0" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/gustavo-machado-3a61723b0" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a>
             <a href="mailto:gu.vip.112@gmail.com">E-mail</a>
         </div>
-    </footer>
-    <a class="voltar-topo" href="#inicio">Voltar ao início</a>
+        <a class="voltar-topo" href="#inicio">Voltar ao início</a>
     </footer>
 </body>
 
